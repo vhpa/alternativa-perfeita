@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Admin • Alternativa Perfeita</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ======== ADMIN (PAGE) ======== -->
+  <div id="admin-overlay" style="display:block">
+    <!-- LOGIN -->
+    <div class="admin-login" id="adminLogin">
+      <div class="login-card">
+        <div class="login-logo">⚡ PAINEL ADMIN</div>
+        <div class="login-sub">Alternativa Perfeita Academia</div>
+        <div class="form-group">
+          <label>Usuário</label>
+          <input type="text" id="loginUser" placeholder="admin" />
+        </div>
+        <div class="form-group">
+          <label>Senha</label>
+          <input type="password" id="loginPass" placeholder="••••••••" onkeydown="if(event.key==='Enter')doLogin()" />
+        </div>
+        <button class="btn-login" onclick="doLogin()">Entrar</button>
+        <div class="login-error" id="loginError">Usuário ou senha incorretos</div>
+        <div style="text-align:center;margin-top:1rem">
+          <a href="alternativa-perfeita.html#home" style="color:var(--text-muted);font-size:0.85rem">← Voltar ao site</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="admin-dash" id="adminDash">
+      <div class="admin-topbar">
+        <div class="admin-topbar-inner">
+          <div class="admin-title">⚡ PAINEL ADMIN</div>
+          <div class="admin-user">
+            <span>Olá, <strong>Admin</strong></span>
+            <button class="btn-logout" onclick="doLogout()">Sair</button>
+          </div>
+        </div>
+      </div>
+      <div class="admin-nav-tabs">
+        <button class="admin-tab active" onclick="showTab('tab-overview',this)">Visão Geral</button>
+        <button class="admin-tab" onclick="showTab('tab-movimento',this)">Editar Movimento</button>
+        <button class="admin-tab" onclick="showTab('tab-alunos',this)">Alunos</button>
+        <button class="admin-tab" onclick="showTab('tab-relatorios',this)">Relatórios</button>
+      </div>
+      <div class="admin-content">
+        <!-- OVERVIEW -->
+        <div class="admin-section active" id="tab-overview">
+          <div class="dash-cards">
+            <div class="dash-card">
+              <div class="dash-card-icon">👥</div>
+              <div class="dash-card-label">Total de Alunos</div>
+              <div class="dash-card-value">347</div>
+              <div class="dash-card-sub">+12 este mês</div>
+            </div>
+            <div class="dash-card">
+              <div class="dash-card-icon">📝</div>
+              <div class="dash-card-label">Matrículas do Mês</div>
+              <div class="dash-card-value">28</div>
+              <div class="dash-card-sub">Abril 2025</div>
+            </div>
+            <div class="dash-card highlight">
+              <div class="dash-card-icon">🏆</div>
+              <div class="dash-card-label">Plano Mais Vendido</div>
+              <div class="dash-card-value" style="font-size:1.8rem">Semestral</div>
+              <div class="dash-card-sub">42% das matrículas</div>
+            </div>
+            <div class="dash-card">
+              <div class="dash-card-icon">📊</div>
+              <div class="dash-card-label">Movimento Agora</div>
+              <div class="dash-card-value" id="currentMovement">65%</div>
+              <div class="dash-card-sub">Moderado</div>
+            </div>
+          </div>
+          <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;font-weight:700;margin-bottom:1rem">Últimas Matrículas</h3>
+          <div style="background:var(--dark2);border:1px solid rgba(255,255,255,0.07);border-radius:8px;overflow:hidden">
+            <table class="admin-table">
+              <thead><tr><th>Nome</th><th>Plano</th><th>Data</th><th>Unidade</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>Ana Silva</td><td>Semestral</td><td>05/04/2025</td><td>Unid. 1</td><td><span class="badge badge-green">Ativo</span></td></tr>
+                <tr><td>Carlos Mendes</td><td>Anual</td><td>04/04/2025</td><td>Unid. 2</td><td><span class="badge badge-green">Ativo</span></td></tr>
+                <tr><td>Fernanda Lima</td><td>Mensal</td><td>03/04/2025</td><td>Unid. 1</td><td><span class="badge badge-yellow">Pendente</span></td></tr>
+                <tr><td>Roberto Santos</td><td>Semestral</td><td>02/04/2025</td><td>Unid. 3</td><td><span class="badge badge-green">Ativo</span></td></tr>
+                <tr><td>Mariana Costa</td><td>Mensal</td><td>01/04/2025</td><td>Unid. 2</td><td><span class="badge badge-blue">Gympass</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- MOVIMENTO EDITOR -->
+        <div class="admin-section" id="tab-movimento">
+          <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;font-weight:700;margin-bottom:0.5rem">Editar Horários de Movimento</h3>
+          <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:1.5rem">Ajuste o nível de movimento por horário. Esses dados alimentam o gráfico público do site.</p>
+          <div style="margin-bottom:1rem">
+            <div class="day-selector" id="adminDaySelector"></div>
+          </div>
+          <div class="mov-grid" id="movEditorGrid"></div>
+          <div style="display:flex;align-items:center;margin-top:1.5rem">
+            <button class="btn-save-mov" onclick="saveMovement()">💾 Salvar Alterações</button>
+            <span class="save-success" id="saveSuccess">✓ Salvo com sucesso!</span>
+          </div>
+          <div style="margin-top:2rem;background:var(--dark2);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:1.5rem">
+            <p style="font-size:0.85rem;margin-bottom:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;letter-spacing:0.05em">Prévia do gráfico</p>
+            <div style="position:relative;width:100%;height:200px">
+              <canvas id="adminMovChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- ALUNOS -->
+        <div class="admin-section" id="tab-alunos">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;flex-wrap:wrap;gap:1rem">
+            <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;font-weight:700">Gerenciar Alunos</h3>
+            <a href="https://wa.me/5511956677257?text=Nova%20matrícula" target="_blank" style="background:var(--yellow);color:var(--black);padding:0.6rem 1.25rem;border-radius:4px;font-weight:700;font-size:0.85rem;text-decoration:none;letter-spacing:0.05em">+ Nova Matrícula via WA</a>
+          </div>
+          <div style="background:var(--dark2);border:1px solid rgba(255,255,255,0.07);border-radius:8px;overflow:auto">
+            <table class="admin-table">
+              <thead><tr><th>#</th><th>Nome</th><th>Plano</th><th>Início</th><th>Vencimento</th><th>Unidade</th><th>Status</th></tr></thead>
+              <tbody id="alunosTable"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- RELATÓRIOS -->
+        <div class="admin-section" id="tab-relatorios">
+          <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;font-weight:700;margin-bottom:1.5rem">Relatórios</h3>
+          <div class="report-grid">
+            <div class="report-chart-box">
+              <div class="report-chart-title">Alunos por Plano</div>
+              <div style="position:relative;width:100%;height:220px">
+                <canvas id="reportPlanosChart"></canvas>
+              </div>
+            </div>
+            <div class="report-chart-box">
+              <div class="report-chart-title">Movimento por Horário (Semana)</div>
+              <div style="position:relative;width:100%;height:220px">
+                <canvas id="reportMovChart"></canvas>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:1.5rem" class="report-chart-box">
+            <div class="report-chart-title">Matrículas por Mês (2025)</div>
+            <div style="position:relative;width:100%;height:200px">
+              <canvas id="reportMatriculasChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

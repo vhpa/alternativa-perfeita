@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alternativa Perfeita Academia</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- admin - admin123 -->
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">ALTERNATIVA<span> PERFEITA</span></a>
+    <ul class="nav-links">
+      <li><a href="#unidades">Unidades</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#horarios">Horários</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a href="https://wa.me/5511956677257?text=Olá,%20tudo%20bem?" target="_blank" class="nav-cta">Matricular-se</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#unidades" onclick="toggleMenu()">Unidades</a>
+  <a href="#sobre" onclick="toggleMenu()">Sobre</a>
+  <a href="#horarios" onclick="toggleMenu()">Horários de Pico</a>
+  <a href="#planos" onclick="toggleMenu()">Planos</a>
+  <a href="#contato" onclick="toggleMenu()">Contato</a>
+  <a href="https://wa.me/5511956677257?text=Olá,%20tudo%20bem?" target="_blank">💬 WhatsApp</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-accent"></div>
+  <div class="hero-accent2"></div>
+  <div style="position:relative;z-index:1;max-width:900px">
+    <div class="hero-badge">🏆 Academia em Caucaia do Alto</div>
+    <h1 class="hero-title">
+      Alternativa
+      <span class="highlight">Perfeita</span>
+      Academia
+    </h1>
+    <p class="hero-subtitle">Promovendo a Saúde e o Bem-estar</p>
+    <div class="hero-rating">
+      <span class="stars">★★★★★</span>
+      <span class="rating-text"><span class="rating-bold">4.9</span> — 160 avaliações no Google</span>
+    </div>
+    <div class="hero-pills">
+      <span class="pill gold">🎽 Primeira Aula GRÁTIS</span>
+      <span class="pill">✓ Gympass</span>
+      <span class="pill">✓ TotalPass</span>
+      <span class="pill">📅 Aberto 7 dias por semana</span>
+    </div>
+    <div class="hero-ctas">
+      <a href="https://wa.me/5511956677257?text=Olá,%20tudo%20bem?" target="_blank" class="btn-primary">💬 Falar no WhatsApp</a>
+      <a href="#planos" class="btn-secondary">Ver Planos</a>
+    </div>
+  </div>
+  <div class="scroll-hint"><span></span></div>
+</section>
+
+<!-- UNIDADES -->
+<section id="unidades">
+  <div class="container">
+    <p class="section-label">Nossa Rede</p>
+    <h2 class="section-title">3 Unidades</h2>
+    <div class="section-divider"></div>
+    <div class="units-grid">
+      <div class="unit-card fade-in">
+        <div class="unit-num">01</div>
+        <div class="unit-name">Caucaia do Alto</div>
+        <div class="unit-addr">R. Manuel Lopes, 170 — Caucaia do Alto<br>Cotia - SP, 06727-212</div>
+        <div class="unit-hours">
+          <strong>Segunda a Quinta:</strong> 06h às 23h<br>
+          <strong>Sexta:</strong> 06h às 22h<br>
+          <strong>Sáb/Dom:</strong> Fechada<br>
+          <strong>Feriados:</strong> 08h às 13h
+        </div>
+        <span class="unit-tag">📍 Unidade Principal</span>
+      </div>
+      <div class="unit-card fade-in">
+        <div class="unit-num">02</div>
+        <div class="unit-name">Centro Caucaia</div>
+        <div class="unit-addr">Av. Roque Celestino Pires, 407<br>Centro (Caucaia do Alto) — Cotia - SP</div>
+        <div class="unit-hours">
+          <strong>Segunda a Sexta:</strong> 06h às 22h<br>
+          <strong>Sábado:</strong> 08h às 13h<br>
+          <strong>Domingo:</strong> 08h às 13h<br>
+          <strong>Feriados:</strong> 08h às 13h
+        </div>
+        <span class="unit-tag">📍 Unidade Centro</span>
+      </div>
+      <div class="unit-card featured fade-in">
+        <div class="unit-new-badge">🆕 Nova!</div>
+        <div class="unit-num">03</div>
+        <div class="unit-name">Água Espraiada</div>
+        <div class="unit-addr">R. Antônio Vaz Píres, 531<br>Água Espraiada — Cotia - SP, 06726-470</div>
+        <div class="unit-hours">
+          <strong>Em breve:</strong> Consulte horários<br>no WhatsApp
+        </div>
+        <span class="unit-tag" style="background:rgba(255,214,0,0.1);border-color:rgba(255,214,0,0.3);color:var(--yellow);">⭐ Nova Unidade Inaugurada</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="container">
+    <p class="section-label">Quem Somos</p>
+    <h2 class="section-title">Sobre a Academia</h2>
+    <div class="section-divider"></div>
+    <div class="sobre-grid">
+      <div>
+        <div class="sobre-text">
+          <p>Buscamos evolução constante em atendimento e estrutura. Somos uma academia estruturada e preparada, com frequentes investimentos em equipamentos modernos para facilitar o treino dos alunos, buscando sempre mais satisfação e qualidade de vida.</p>
+          <p>Nossa equipe de profissionais está sempre pronta para te ajudar a alcançar seus objetivos, seja emagrecimento, hipertrofia ou qualidade de vida.</p>
+        </div>
+        <div class="sobre-features">
+          <div class="feature-item">
+            <div class="feature-icon">📊</div>
+            <span class="feature-label">Avaliação Física</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🥗</div>
+            <span class="feature-label">Avaliação Nutricional</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">💊</div>
+            <span class="feature-label">Venda de Suplementos</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🏋️</div>
+            <span class="feature-label">Instrutores Qualificados</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">✓</div>
+            <span class="feature-label">Gympass & TotalPass</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🎓</div>
+            <span class="feature-label">1ª Aula Grátis</span>
+          </div>
+        </div>
+      </div>
+      <div class="sobre-stats">
+        <div class="stat-big fade-in">
+          <div class="num">3</div>
+          <div class="lbl">Unidades em Caucaia do Alto</div>
+        </div>
+        <div class="stat-big fade-in">
+          <div class="num">4.9★</div>
+          <div class="lbl">Avaliação Google (160 reviews)</div>
+        </div>
+        <div class="days-badge fade-in">
+          <div class="days-title">☀️ Domingo a Domingo</div>
+          <div class="days-sub">Aberto todos os dias, inclusive feriados</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos">
+  <div class="container">
+    <p class="section-label">Avaliações</p>
+    <h2 class="section-title">O que dizem nossos alunos</h2>
+    <div class="section-divider"></div>
+    <div class="reviews-grid">
+      <div class="review-card fade-in">
+        <div class="review-quote">"</div>
+        <p class="review-text">Um lugar top, espaçoso, instrutores atenciosos, equipamentos de primeira... Recomendo demais!</p>
+        <div class="review-stars">★★★★★</div>
+        <div class="review-author">Aluno verificado · Google</div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-quote">"</div>
+        <p class="review-text">Profissionais top, ambiente top, vale a pena o investimento. Melhor decisão que tomei!</p>
+        <div class="review-stars">★★★★★</div>
+        <div class="review-author">Aluno verificado · Google</div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-quote">"</div>
+        <p class="review-text">Melhor academia da região, aparelhos novos, completa e os instrutores são ótimos. Super indicada!</p>
+        <div class="review-stars">★★★★★</div>
+        <div class="review-author">Aluno verificado · Google</div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-quote">"</div>
+        <p class="review-text">Excelente academia, aparelhos muito bons, esteiras, tudo maravilhoso, ambiente familiar, professores atenciosos.</p>
+        <div class="review-stars">★★★★★</div>
+        <div class="review-author">Aluno verificado · Google</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HORÁRIOS DE PICO -->
+<section id="horarios">
+  <div class="container">
+    <p class="section-label">Planeje sua visita</p>
+    <h2 class="section-title">Horários de Movimento</h2>
+    <div class="section-divider"></div>
+    <p style="color:var(--text-muted);margin-bottom:1.5rem;font-size:0.95rem;">Veja os melhores horários para treinar sem filas</p>
+    <div class="horarios-header">
+      <div class="day-selector" id="daySelector"></div>
+    </div>
+    <div class="chart-wrapper">
+      <div style="position:relative;width:100%;height:260px">
+        <canvas id="movChart"></canvas>
+      </div>
+      <div class="chart-legend">
+        <div class="legend-item"><div class="legend-dot" style="background:#4CAF50"></div> Tranquilo</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#FFC107"></div> Moderado</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#FF5722"></div> Movimentado</div>
+      </div>
+      <p class="chart-note">* Dados atualizados pelo administrador da academia</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section id="planos">
+  <div class="container">
+    <p class="section-label">Invista em Você</p>
+    <h2 class="section-title">Nossos Planos</h2>
+    <div class="section-divider"></div>
+    <div class="plans-grid">
+      <div class="plan-card fade-in">
+        <div class="plan-name">Mensal</div>
+        <div class="plan-period">Renovação mensal</div>
+        <div class="plan-price-area">
+          <div class="plan-price"><span>R$</span> 140</div>
+          <div class="plan-price-note">/mês</div>
+        </div>
+        <ul class="plan-features">
+          <li>Acesso à academia</li>
+          <li>Instrutores disponíveis</li>
+          <li>Cancele quando quiser</li>
+        </ul>
+        <a href="https://wa.me/5511956677257?text=Olá,%20tudo%20bem?%20Tenho%20interesse%20no%20Plano%20Mensal!" target="_blank" class="btn-plan">Matricular-se</a>
+      </div>
+      <div class="plan-card fade-in">
+        <div class="plan-name">Trimestral</div>
+        <div class="plan-period">6 meses de compromisso</div>
+        <div class="plan-price-area">
+          <div class="plan-price"><span>R$</span> 130</div>
+          <div class="plan-price-note">/mês · Ou R$360 à vista</div>
+        </div>
+        <ul class="plan-features">
+          <li>Acesso à academia</li>
+          <li>Instrutores disponíveis</li>
+          <li>Desconto de 8% em relação ao plano mensal</li>
+        </ul>
+        <a href="https://wa.me/5511956677257?text=Olá,%20tudo%20bem?%20Tenho%20interesse%20no%20Plano%20Semestral!" target="_blank" class="btn-plan">Matricular-se</a>
+      </div>
+      <div class="plan-card fade-in">
+        <div class="plan-name">Semestral</div>
+        <div class="plan-period">6 meses de compromisso</div>
+        <div class="plan-price-area">
+          <div class="plan-price"><span>R$</span> 120</div>
+          <div class="plan-price-note">/mês · Ou R$660 à vista</div>
+        </div>
+        <ul class="plan-features">
+          <li>Acesso à academia</li>
+          <li>Instrutores disponíveis</li>
+          <li>Desconto de 15% em relação ao plano mensal</li>
+        </ul>
+        <a href="https://wa.me/5511956677257?text=Olá,%20tudo%20bem?%20Tenho%20interesse%20no%20Plano%20Semestral!" target="_blank" class="btn-plan">Matricular-se</a>
+      </div>
+      <div class="plan-card featured fade-in">
+        <div class="plan-popular">Mais Popular</div>
+        <div class="plan-name">Anual</div>
+        <div class="plan-period">12 meses de compromisso</div>
+        <div class="plan-price-area">
+          <div class="plan-price"><span>R$</span> 99,99</div>
+          <div class="plan-price-note">/mês · Ou R$1080 à vista</div>
+        </div>
+        <ul class="plan-features">
+          <li>Acesso à academia</li>
+          <li>Instrutores disponíveis</li>
+          <li>Maior economia — 29% off</li>
+        </ul>
+        <a href="https://wa.me/5511956677257?text=Olá,%20tudo%20bem?%20Tenho%20interesse%20no%20Plano%20Anual!" target="_blank" class="btn-plan">Matricular-se</a>
+      </div>
+    </div>
+    <div class="gympass-banner fade-in">
+      <p>✅ Aceitamos <strong>Gympass</strong> e <strong>TotalPass</strong> — Consulte disponibilidade pelo WhatsApp</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="container">
+    <p class="section-label">Onde Estamos</p>
+    <h2 class="section-title">Contato & Localização</h2>
+    <div class="section-divider"></div>
+    <div class="contact-grid">
+      <!-- Unidade 1 -->
+      <div class="contact-card fade-in">
+        <div class="contact-card-header">
+          <div class="contact-unit-num">01</div>
+          <div>
+            <div style="font-weight:700;font-size:1rem">Caucaia do Alto</div>
+            <div class="contact-unit-name">Unidade Principal</div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps?q=R.+Manuel+Lopes,+170+-+Caucaia+do+Alto,+Cotia+-+SP&output=embed" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="contact-info">
+          <div class="contact-info-row">
+            <span class="contact-icon">📍</span>
+            <div class="contact-info-text">
+              <strong>Endereço</strong>
+              R. Manuel Lopes, 170 — Caucaia do Alto<br>Cotia - SP, 06727-212
+            </div>
+          </div>
+          <div class="contact-info-row">
+            <span class="contact-icon">🕐</span>
+            <div class="contact-info-text">
+              <strong>Horários</strong>
+              Seg–Qui: 06h–23h · Sex: 06h–22h<br>Sáb/Dom: Fechada · Feriados: 08h–13h
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Unidade 2 -->
+      <div class="contact-card fade-in">
+        <div class="contact-card-header">
+          <div class="contact-unit-num">02</div>
+          <div>
+            <div style="font-weight:700;font-size:1rem">Centro Caucaia</div>
+            <div class="contact-unit-name">Av. Roque Celestino</div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.9!2d-47.0208647!3d-23.6824116!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cfa655739decdd%3A0x5513c3caa7fc3fd4!2sAv.%20Roque%20Celestino%20Pires%2C%20407!5e0!3m2!1spt!2sbr!4v1" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="contact-info">
+          <div class="contact-info-row">
+            <span class="contact-icon">📍</span>
+            <div class="contact-info-text">
+              <strong>Endereço</strong>
+              Av. Roque Celestino Pires, 407<br>Centro (Caucaia do Alto) — Cotia - SP
+            </div>
+          </div>
+          <div class="contact-info-row">
+            <span class="contact-icon">🕐</span>
+            <div class="contact-info-text">
+              <strong>Horários</strong>
+              Seg–Sex: 06h–22h<br>Sáb/Dom/Feriados: 08h–13h
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Unidade 3 -->
+      <div class="contact-card fade-in">
+        <div class="contact-card-header">
+          <div class="contact-unit-num" style="color:#81C784">03</div>
+          <div>
+            <div style="font-weight:700;font-size:1rem">Água Espraiada</div>
+            <div class="contact-unit-name" style="color:#81C784">🆕 Nova Unidade</div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.9!2d-47.051292!3d-23.6615662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cfa75008a62cdb%3A0x41ea3324593a4e17!2sR.%20Ant%C3%B4nio%20Vaz%20P%C3%ADres%2C%20531!5e0!3m2!1spt!2sbr!4v1" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="contact-info">
+          <div class="contact-info-row">
+            <span class="contact-icon">📍</span>
+            <div class="contact-info-text">
+              <strong>Endereço</strong>
+              R. Antônio Vaz Píres, 531<br>Água Espraiada — Cotia - SP, 06726-470
+            </div>
+          </div>
+          <div class="contact-info-row">
+            <span class="contact-icon">🕐</span>
+            <div class="contact-info-text">
+              <strong>Horários</strong>
+              Consulte no WhatsApp
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Redes Sociais -->
+    <div class="social-section">
+      <a href="https://wa.me/5511956677257?text=Olá,%20tudo%20bem?" target="_blank" class="social-link whatsapp-link">💬 WhatsApp (11) 95667-7257</a>
+      <a href="https://www.instagram.com/alternativaperfeitaacademia" target="_blank" class="social-link">📸 @alternativaperfeitaacademia</a>
+      <a href="https://www.instagram.com/alternativaperfeitaespraiada" target="_blank" class="social-link">📸 @alternativaperfeitaespraiada</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">ALTERNATIVA PERFEITA ACADEMIA</div>
+  <div class="footer-sub">Promovendo a Saúde e o Bem-estar • 3 Unidades em Cotia - SP</div>
+  <div class="footer-copy">© 2025 Alternativa Perfeita Academia · Todos os direitos reservados · <a href="admin.html" style="color:var(--gray);text-decoration:none">Admin</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
